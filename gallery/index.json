@@ -1,0 +1,47 @@
+[
+  {
+    "id": "home-sim",
+    "name": "Home simulator",
+    "description": "A simulated home (lights and a thermostat) to try Oh'Jarvis without any real device.",
+    "version": 3,
+    "framework": 3,
+    "file": "home-sim.ohjarvis.tgz",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "shopping-list",
+    "name": "Shopping list",
+    "description": "Keeps the household shopping list: add things by voice or touch, sorted by aisle, tick them off in the shop, and get suggestions from what you usually buy.",
+    "version": 2,
+    "framework": 3,
+    "file": "shopping-list.ohjarvis.tgz",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "stock-trends",
+    "name": "Stock trends",
+    "description": "Follows the share prices of Nvidia, Apple and any other stock you add, and analyses their trend (moving averages, momentum, performance) from free Yahoo Finance data.",
+    "version": 3,
+    "framework": 3,
+    "file": "stock-trends.ohjarvis.tgz",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "weather",
+    "name": "Weather",
+    "description": "Shows the current weather (sky, temperature, wind) and a short daily forecast for Platja d'Aro on the Costa Brava, from the free Open-Meteo service, and announces when rain starts or stops, when strong wind begins or ends, and when rain is likely tomorrow.",
+    "version": 5,
+    "framework": 3,
+    "file": "weather.ohjarvis.tgz",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "website-watcher",
+    "name": "Website watcher",
+    "description": "Watches websites: checks each address every minute, records whether it is up and how fast it answers, and tells you when a site goes down or comes back.",
+    "version": 2,
+    "framework": 3,
+    "file": "website-watcher.ohjarvis.tgz",
+    "published": "2026-12-06"
+  }
+]

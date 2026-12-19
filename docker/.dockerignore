@@ -1,0 +1,36 @@
+# The image is made of server/ (the program) and gallery/. Nothing of this
+# installation goes into it: everything that is yours is in server/data. (The
+# last three are where earlier copies kept the apps and the Claude sign-in.)
+server/node_modules
+server/data
+server/test
+server/apps
+server/temp
+server/home
+
+# Secrets and build leftovers
+**/.env
+**/secrets.env
+.github-token
+.gitea-token
+.cache
+ohjarvis-*.sh
+ohjarvis-*.sh.gz
+**/.git
+**/.DS_Store
+**/*.log
+
+# Markdown is documentation, except what the program reads or must carry:
+# the contract every app is built against, and the changelog.
+**/*.md
+!server/template/**/*.md
+!server/CHANGELOG.md
+!server/seed/apps/*/README.md
+
+# NOT `**/*.sh`: root-relative is deliberate here. Scripts in the project folder
+# are excluded, but docker/entrypoint.sh is COPY'd by name and the build fails
+# without it.
+*.sh
+scripts
+docs
+website

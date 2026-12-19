@@ -1,0 +1,39 @@
+# OhJarvis
+# Usage: docker compose up -d
+#
+# Then open http://<this-host>:7700 and, on the System page, sign in with your
+# Claude account. OhJarvis has no login: keep it on a network you trust.
+
+services:
+  ohjarvis:
+    image: ${DOCKER_REPO:-docker.io/charlyrohart/ohjarvis}:${VERSION:-latest}
+    # build:
+    #   context: ..
+    #   dockerfile: docker/Dockerfile
+
+    # The host's network, so that Jarvis finds the devices on your home network
+    # (they announce themselves by broadcast, which does not cross into a
+    # container's own network) and so that the dashboard answers to this
+    # machine's names. The dashboard is on port 7700 and, for the microphone,
+    # on https port 7743; apps use ports from 7710, on this machine only.
+    network_mode: host
+
+    # Without the host's network (Docker Desktop on macOS or Windows): remove
+    # network_mode above and publish the ports instead. Jarvis then cannot scan
+    # for devices; tell it their addresses.
+    # ports:
+    #   - "7700:7700"
+    #   - "7743:7743"
+
+    # Everything that is yours: your apps and their data, what Jarvis remembers,
+    # the Claude sign-in and the gallery. A new image is an upgrade; this volume
+    # is never replaced.
+    volumes:
+      - ohjarvis:/data
+
+    # On stop, OhJarvis stops its apps, the assistant and any build first.
+    stop_grace_period: 20s
+    restart: unless-stopped
+
+volumes:
+  ohjarvis:

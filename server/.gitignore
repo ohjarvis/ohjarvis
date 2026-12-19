@@ -1,0 +1,13 @@
+# Everything that is yours: your apps and their data, Claude Code's folder
+# (the sign-in), and this installation's state. Share an app by publishing it
+# to the gallery.
+data/
+
+# Dependencies
+node_modules/
+
+# Where earlier copies kept the apps and Claude Code's folder, until the next
+# start moves them into data/
+/apps/
+/temp/
+/home/

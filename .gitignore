@@ -1,0 +1,10 @@
+website/
+
+# Build outputs, the download cache, and tokens
+ohjarvis-*.sh
+ohjarvis-*.sh.gz
+ohjarvis-website-*.tar.gz
+.cache/
+/.dockerignore
+.github-token
+.gitea-token

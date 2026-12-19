@@ -1,0 +1,22 @@
+OhJarvis
+Copyright 2026 Charly Rohart
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. It is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; see the License (LICENSE) for details.
+
+Apps belong to whoever makes them. As an additional permission under section 7
+of that License, an app that OhJarvis runs, and that uses it only through the
+app format described in template/CLAUDE.md, is not covered by the License
+for that reason: its author chooses its license. What an app starts from
+(template/), the simulated home and the gallery that come with it (seed/)
+are under the Apache License, Version 2.0 (LICENSE-APPS).
+
+The server's dashboard includes the Geist and Geist Mono fonts
+(core/ui/fonts/), copyright The Geist Project Authors, licensed under
+the SIL Open Font License 1.1 (core/ui/fonts/OFL.txt).
+
+The Claude Code CLI that OhJarvis runs is not part of OhJarvis: it is
+installed by npm and comes under its own terms.

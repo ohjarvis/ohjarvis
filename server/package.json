@@ -1,0 +1,21 @@
+{
+  "name": "ohjarvis",
+  "version": "1.0.0",
+  "description": "A personal Jarvis: one voice in front of an ecosystem of apps that it designs, builds, runs and repairs itself.",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "start": "node core/server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^2.1.353"
+  },
+  "allowScripts": {
+    "@anthropic-ai/claude-code@2.1.353": true
+  }
+}

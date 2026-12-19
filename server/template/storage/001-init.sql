@@ -1,0 +1,2 @@
+-- Tables of this module. Applied once to data/module.db.
+-- Never edit a migration that has been deployed: add 002-....sql instead.

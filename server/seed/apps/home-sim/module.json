@@ -1,0 +1,33 @@
+{
+  "id": "home-sim",
+  "name": "Home simulator",
+  "description": "A simulated home (lights and a thermostat) to try Oh'Jarvis without any real device.",
+  "version": 3,
+  "framework": 3,
+  "settings": {
+    "rooms": {
+      "description": "Rooms that have a light",
+      "type": "list",
+      "default": [
+        "living room",
+        "kitchen",
+        "bedroom",
+        "office"
+      ]
+    },
+    "cold_alert": {
+      "description": "Warn when the temperature falls below this many \u00b0C",
+      "type": "number",
+      "default": 16
+    }
+  },
+  "connectors": [],
+  "modules": [],
+  "ai": false,
+  "events": {
+    "light_changed": "A light was switched or dimmed. Data: { room, on, brightness }",
+    "got_cold": "The room fell below the cold alert. Data: { celsius }",
+    "warm_again": "The room is back above the cold alert. Data: { celsius }"
+  },
+  "permissions": []
+}
